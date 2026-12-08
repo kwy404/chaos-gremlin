@@ -1,0 +1,80 @@
+{
+  "name": "chaos-gremlin",
+  "version": "0.1.0",
+  "description": "Chaos engineering for Node and TypeScript. A troop of gremlins that inject latency, errors, timeouts and resource pressure into your app on purpose, so you find out what breaks before your users do. Netflix Simian Army style fault injection with safety rails, Express and fetch integrations and a terminal CLI.",
+  "keywords": [
+    "chaos engineering",
+    "chaos monkey",
+    "fault injection",
+    "resilience",
+    "resilience testing",
+    "failure testing",
+    "simian army",
+    "latency injection",
+    "fault tolerance",
+    "reliability",
+    "sre",
+    "site reliability",
+    "nodejs",
+    "typescript",
+    "express",
+    "middleware",
+    "testing",
+    "netflix",
+    "gremlin"
+  ],
+  "author": "kwy404 <thekaway404@gmail.com>",
+  "license": "MIT",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./auto": {
+      "import": "./dist/auto.js",
+      "require": "./dist/auto.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "gremlin": "./dist/cli.js",
+    "chaos-gremlin": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "README.pt-BR.md",
+    "README.es.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup",
+    "test": "node --test --import tsx test/*.test.ts",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "deadlynx": "^0.1.1",
+    "faultferry": "^0.1.1",
+    "lockbadger": "^0.1.1",
+    "envyak": "^0.1.1",
+    "ttyhawk": "^0.1.1"
+  },
+  "devDependencies": {
+    "edgegoat": "^1.1.1",
+    "tsup": "^9.0.0",
+    "tsx": "^4.0.0",
+    "typescript": "^5.6.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/kwy404/chaos-gremlin.git"
+  },
+  "homepage": "https://kwy404.zupte.com/chaos-gremlin"
+}

@@ -1,0 +1,7 @@
+node_modules
+dist
+*.log
+.env
+chaos-logs
+coverage
+.DS_Store

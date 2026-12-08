@@ -1,3 +1,23 @@
+<p align="center">
+  <a href="https://kwy404.github.io/chaos-gremlin/">
+    <img src="https://cdn.jsdelivr.net/gh/kwy404/chaos-gremlin@main/docs/assets/banner.svg" alt="chaos-gremlin: break it on purpose, before your users do" width="820">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://www.npmjs.com/package/chaos-gremlin"><img src="https://img.shields.io/npm/v/chaos-gremlin.svg?label=npm&color=19c35a" alt="npm version"></a>
+  <a href="https://github.com/kwy404/chaos-gremlin/blob/main/LICENSE"><img src="https://img.shields.io/npm/l/chaos-gremlin.svg?color=19c35a" alt="MIT license"></a>
+  <img src="https://img.shields.io/badge/tests-130%20passing-19c35a" alt="130 tests passing">
+  <img src="https://img.shields.io/badge/deps-zero%20third%20party-19c35a" alt="zero third-party deps">
+</p>
+
+<p align="center">
+  <b><a href="https://kwy404.github.io/chaos-gremlin/">Website</a></b> &middot;
+  <a href="https://www.npmjs.com/package/chaos-gremlin">npm</a> &middot;
+  <a href="./README.pt-BR.md">Portugues</a> &middot;
+  <a href="./README.es.md">Espanol</a>
+</p>
+
 # chaos-gremlin
 
 Chaos engineering for Node and TypeScript. A troop of gremlins that break your app on purpose, so you find out what happens before your users do. Netflix Simian Army style fault injection with real safety rails, an autopilot that fuzzes your own code, Express and fetch integrations, and a terminal CLI.

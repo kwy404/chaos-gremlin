@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="chaos-gremlin">
+  <rect width="64" height="64" rx="14" fill="#07140c"/>
+  <path d="M14 30 C14 16 22 10 32 10 C42 10 50 16 50 30 C50 44 42 52 32 52 C22 52 14 44 14 30 Z" fill="#3fd06a" stroke="#9dff5b" stroke-width="2"/>
+  <path d="M16 14 C8 8 6 2 9 -1 C17 1 23 7 25 15 Z" fill="#3fd06a"/>
+  <path d="M48 14 C56 8 58 2 55 -1 C47 1 41 7 39 15 Z" fill="#3fd06a"/>
+  <circle cx="25" cy="31" r="7" fill="#07140c"/><circle cx="39" cy="31" r="7" fill="#07140c"/>
+  <circle cx="25" cy="31" r="4" fill="#ffd23f"/><circle cx="39" cy="31" r="4" fill="#ffd23f"/>
+  <path d="M22 42 C27 48 37 48 42 42 l-3 5 -3 -4 -4 5 -3 -4 -4 4 Z" fill="#07140c"/>
+</svg>

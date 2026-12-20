@@ -1,3 +1,5 @@
+<p align="center"><a href="https://github.com/sponsors/kwy404"><img src="https://img.shields.io/badge/Sponsor-kwy404-EA4AAA?style=for-the-badge&logo=githubsponsors&logoColor=white" alt="Sponsor kwy404 on GitHub"></a></p>
+
 # chaos-gremlin
 
 Engenharia do caos para Node e TypeScript. Uma tropa de gremlins que quebra seu app de proposito, pra voce descobrir o que acontece antes dos seus usuarios descobrirem. Injecao de falhas no estilo Simian Army da Netflix, com trava de seguranca de verdade, um autopilot que fuzza o seu proprio codigo, integracoes com Express e fetch, e um CLI de terminal.
